@@ -1,5 +1,5 @@
 # ⚔️ ZAN
-
+[🇩🇪 Deutsche Version](README.de.md)
 **A first-person samurai sword-fighting game for Windows and macOS.**
 Short, dangerous fights where good timing beats fast clicking.
 
